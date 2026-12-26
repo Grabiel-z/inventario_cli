@@ -1,0 +1,14 @@
+/target/
+
+# Base de datos SQLite
+/data/*.db
+/data/*.db-shm
+/data/*.db-wal
+
+# Variables de entorno
+.env
+.env.*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
